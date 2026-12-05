@@ -5,3 +5,8 @@ Feature: Login ACME Bank
     Scenario: Pagina de login cargada
       When Se obtiene el titulo con el driver
       Then Se verifica que el titulo obtenido es "ACME Bank - Login"
+
+    Scenario: Login exitoso
+      When Se completa el formulario con el username "admin" y el password "12345"
+      Then Se verifica que el mensaje es "Bienvenido, admin"
+
