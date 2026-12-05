@@ -3,18 +3,22 @@ package steps;
 import io.cucumber.java.PendingException;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
+import io.cucumber.java.en.When;
 
 public class LoginSteps {
 
-    @Given("Se navega a la pagina de Login")
-    public void navegarPagina() {
-        // Write code here that turns the phrase above into concrete actions
-        throw new PendingException();
+    @Given("Se navega a la pagina {string}")
+    public void navegarPagina(String pagina) {
+
     }
 
-    @Then("Se muestra el titulo de la pagina {string}")
+    @When("Se obtiene el titulo con el driver")
+    public void obtenerTitulo() {
+
+    }
+
+    @Then("Se verifica que el titulo obtenido es {string}")
     public void verificarTitulo(String tituloEsperado) {
-        // Write code here that turns the phrase above into concrete actions
-        throw new PendingException();
+
     }
 }

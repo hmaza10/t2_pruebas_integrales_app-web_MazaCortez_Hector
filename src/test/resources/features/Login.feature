@@ -1,6 +1,7 @@
 Feature: Login ACME Bank
   Background: Precondicion
-    Given Se navega a la pagina de Login
+    Given Se navega a la pagina "login_acmebank.html"
 
     Scenario: Pagina de login cargada
-      Then Se muestra el titulo de la pagina "ACMEN Bank - Login"
+      When Se obtiene el titulo con el driver
+      Then Se verifica que el titulo obtenido es "ACME Bank - Login"
